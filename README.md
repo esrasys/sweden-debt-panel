@@ -49,8 +49,13 @@ A panel of all **290 municipalities × 16 years** of Kronofogden (Swedish Enforc
 | 7. Long run | Johansen / Engle–Granger cointegration | Residuals of the levels model are stationary (Fisher-ADF p < 0.001), consistent with cointegration. The first-difference model gives the same rate effect (+2.7% per pp, p < 0.001). |
 | 8. New | none | Cluster-specific slopes, a Wald test that they are equal, and a stress scenario with 95% DK intervals |
 
+
 **Final model:**
-$$\ln(\text{debtors}_{it}) = \alpha_i + \beta_{c(i)}\,\overline{r}_{t} + \gamma\,t + \varepsilon_{it}$$
+
+```math
+\ln(\text{debtors}_{it}) = \alpha_i + \beta_{c(i)}\,\bar{r}_t + \gamma\,t + \varepsilon_{it}
+```
+
 - $\alpha_i$ is a municipality fixed effect.
 - $\overline{r}_{t}$ is the average Riksbank policy rate in force in years $t$ and $t-1$.
 - $\beta_{c(i)}$ is the rate slope for municipality $i$'s cluster.
