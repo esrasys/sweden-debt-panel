@@ -1,0 +1,5 @@
+variable,deterministic,N,fisher_stat,p_value,share_individual_rejections_5pct
+log_debtors,c,290,409.027,1.0,0.0276
+log_debtors,ct,290,415.9596,1.0,0.031
+d_log_debtors,c,290,1390.2661,0.0,0.2414
+resid,n,290,1331.8941,0.0,0.2793

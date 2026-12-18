@@ -1,0 +1,4 @@
+cluster,municipalities,adults_2025,debtors_2025,median_debtors_per_1000_2025,median_garnished_share_2025,median_debt_per_debtor_kSEK_2025,debtor_change_2010_2025_pct
+High stress,82,1439366.0,80593,57.646,0.311,297.437,-0.585
+Low stress,68,4211776.0,150668,29.546,0.297,393.697,4.017
+Medium stress,140,2829762.0,110305,40.651,0.345,302.395,-3.496

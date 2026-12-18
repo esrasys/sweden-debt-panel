@@ -1,0 +1,36 @@
+{
+  "municipalities": 290,
+  "years": [
+    2010,
+    2025
+  ],
+  "cluster_ari_ward_vs_kmeans": 0.405,
+  "chosen": {
+    "method": "k-means",
+    "k": 3,
+    "silhouette": 0.209,
+    "calinski_harabasz": 92.727,
+    "davies_bouldin": 1.487,
+    "dunn": 0.093,
+    "smallest_cluster": 68
+  },
+  "slope_diff_low_minus_high": {
+    "diff": 0.0184,
+    "dk_se": 0.004,
+    "p_value": 0.0
+  },
+  "fe_within_r2_with_unemployment": 0.385,
+  "fe_within_r2_final": 0.368,
+  "fe_within_r2_cluster_slopes": 0.379,
+  "national_fit_mape_pct": 2.18,
+  "fd_params": {
+    "d_unemployment": -0.0015,
+    "d_rate": 0.0266,
+    "const": -0.0071
+  },
+  "fd_pvalues": {
+    "d_unemployment": 0.786,
+    "d_rate": 0.0,
+    "const": 0.2545
+  }
+}

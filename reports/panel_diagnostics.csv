@@ -1,0 +1,6 @@
+test,statistic,p_value,note,mean_abs_corr,rho
+Breusch-Pagan LM (pooled vs panel),26149.1951,0.0,,,
+Hausman (FE vs RE),,,FE and RE slopes identical: regressors vary only over time in a balanced panel,,
+Pesaran CD (cross-sectional dependence),112.3108,0.0,,0.4146,
+Wooldridge AR(1) (serial correlation),385.4089,0.0,,,-0.1387
+Modified Wald (groupwise heteroskedasticity),9559.876,0.0,,,

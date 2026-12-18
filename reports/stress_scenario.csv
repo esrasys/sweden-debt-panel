@@ -1,0 +1,5 @@
+cluster,debtors_2025,pct_per_1pp,change_pct,ci_lo_pct,ci_hi_pct,extra_debtors
+Low stress,150668.0,4.0,17.0,9.5,25.1,25647.1
+Medium stress,110305.0,2.5,10.3,5.1,15.8,11383.4
+High stress,80593.0,2.1,8.7,4.2,13.5,7042.9
+Sweden,341566.0,,12.9,,,44073.5

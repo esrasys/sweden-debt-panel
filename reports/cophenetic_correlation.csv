@@ -1,0 +1,6 @@
+linkage,distance,cophenetic_corr
+ward,euclidean,0.5386
+complete,euclidean,0.5712
+complete,cityblock,0.5126
+average,euclidean,0.7414
+average,cityblock,0.7275

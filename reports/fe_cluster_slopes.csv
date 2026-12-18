@@ -1,0 +1,5 @@
+,coef,dk_se,p_value
+trend,-0.0117,0.0019,0.0
+policy_rate:Low stress,0.0393,0.0085,0.0
+policy_rate:Medium stress,0.0246,0.0062,0.0001
+policy_rate:High stress,0.0209,0.0055,0.0001
