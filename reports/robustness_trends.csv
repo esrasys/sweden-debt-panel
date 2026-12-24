@@ -1,0 +1,6 @@
+model,"Low stress, % per pp","Low stress, p","Medium stress, % per pp","Medium stress, p","High stress, % per pp","High stress, p","low minus high, p"
+Published model (common trend),4.0081,0.0,2.4858,0.0001,2.1166,0.0001,0.0
+Separate trend per cluster,3.4992,0.0,2.7873,0.0,2.0196,0.0001,0.0
+First differences,3.5942,0.0,2.5903,0.0,1.9044,0.0,0.0
+"First differences, separate trends",3.5005,0.0,2.6403,0.0,1.8959,0.0,0.0
+"Separate trends, data to 2021 only",-1.6448,0.0005,-2.3009,0.0116,-1.7684,0.0132,0.7094
