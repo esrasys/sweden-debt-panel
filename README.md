@@ -42,7 +42,7 @@ A panel of all **290 municipalities × 16 years** of Kronofogden (Swedish Enforc
 | Step | PhD (67 countries, CO₂ / GDP / renewables, 1975–2017) | This project (290 municipalities, debt, 2010–2025) |
 |---|---|---|
 | 1. Clustering | Multivariate panel clustering; hierarchical (several linkages and distances) and k-means; k chosen by silhouette, Dunn, Calinski–Harabasz and cophenetic correlation | Same. Each municipality's 3 variables × 16 years are standardised per year and capped at ±3 SD. k = 3 is chosen with k-means, which has the best Davies–Bouldin among balanced solutions, the highest CH, and silhouette 0.21. Agreement with Ward clustering: ARI 0.41. |
-| 2. Outliers | China and India, the US and Luxembourg formed their own groups | Danderyd, Lidingö, Tjörn and Gnesta formed one-member clusters because a few very large debts inflate the average. Fixed with log debt and capping. |
+| 2. Outliers | China and India, the US and Luxembourg formed their own groups | Two kinds: a few huge debts inflating averages (Vadstena, Lidingö, Danderyd, Östhammar) and real structural debt (Ljusnarsberg, Perstorp). Handled with log debt and capping at ±3 SD; removing all 9 outliers changes almost nothing (see Limitations). |
 | 3. Unit roots | ADF: all series I(1) | Fisher (Maddala–Wu) panel ADF. log debtors: unit root not rejected (p = 1.0). First differences: stationary (p < 0.001). |
 | 4. Model choice | Breusch–Pagan LM → panel; Hausman → FE | BP LM rejects pooled OLS (p < 0.001). Hausman isn't informative here: with only national drivers in a balanced panel, FE and RE slopes are identical. FE is used. |
 | 5. Diagnostics | Pesaran CD, Wooldridge, modified Wald all rejected | All three reject: cross-sectional dependence (CD = 112, mean \|ρ\| = 0.41), serial correlation, heteroskedasticity |
@@ -69,7 +69,7 @@ The two-year average was chosen over the current-year rate because it fits bette
 ## Limitations, stated as a validator would
 
 - **Macro drivers are national only.** Unemployment and the rate vary only over time (14 usable years), so identification rests on the time dimension. The next step is municipal unemployment from Arbetsförmedlingen.
-- - **One rate shock.** The difference between clusters holds with separate trends per cluster (+3.5% vs +2.0%) and in first differences (+3.6% vs +1.9%). With data up to 2021 only, it disappears (p = 0.71) and the rate effect turns negative. The result therefore rests on 2022–2025, when inflation was also high: it is an association, not proof of cause.
+- **One rate shock.** The difference between clusters holds with separate trends per cluster (+3.5% vs +2.0%) and in first differences (+3.6% vs +1.9%). With data up to 2021 only, it disappears (p = 0.71) and the rate effect turns negative. The result therefore rests on 2022–2025, when inflation was also high: it is an association, not proof of cause.
 - **Population denominator.** Debtors per 1,000 adults uses each municipality's 2025 adult population for every year, which is used only for clustering. The model uses log counts with fixed effects, so population levels drop out, but population *growth* partly ends up in the trend.
 - **The trend is assumed constant** in the scenario. The 2016 debt-restructuring reform and other policy changes are not modelled separately.
 - **Low power.** With T = 16, individual ADF tests have little power. The panel versions help but don't remove the problem.
@@ -103,6 +103,7 @@ python run_analysis.py        # about 10 s; writes reports/ and figures
 ├── run_analysis.py      # full pipeline: clusters → unit roots → FE + DK → diagnostics → stress
 ├── notebooks/           # step-by-step notebook with outputs
 ├── robustness_outliers.py  # outlier check: remove 9 outliers, redo clusters and model
+├── robustness_trends.py    # separate trends, first differences, data to 2021 only
 ├── src/data.py          # panel construction, macro series
 ├── src/methods.py       # clustering validity, Fisher-ADF, Pesaran CD, Wooldridge, modified Wald, Hausman, BP LM
 └── reports/             # CSV results, results.json, figures
