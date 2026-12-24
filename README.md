@@ -24,7 +24,7 @@ A panel of all **290 municipalities × 16 years** of Kronofogden (Swedish Enforc
    | **Medium stress** | 140 | Umeå, Kiruna; much of Norrland, Småland and Dalarna | 41 | 302 kSEK |
    | **High stress** | 82 | Filipstad, Ljusnarsberg, Södertälje, Botkyrka; parts of Värmland and Skåne | 58 | 297 kSEK |
 
-3. **The surprise: the *lowest*-stress areas are the *most* rate-sensitive.** Metropolitan municipalities react about twice as strongly to rates (+4.0% per pp) as high-stress municipalities (+2.1% per pp). The difference is significant: 0.018, DK SE 0.004, p < 0.001. Debts are larger there and more tied to housing, so a rate shock pushes new groups into payment problems. In high-stress areas the people in debt are largely the same people every year.
+3. **The surprise: the *lowest*-stress areas are the *most* rate-sensitive.** Metropolitan municipalities react about 1.7–1.9 times as sensitive to rates (+4.0% per pp) as high-stress municipalities (+2.1% per pp). The difference is significant: 0.018, DK SE 0.004, p < 0.001. Debts are larger there and more tied to housing, so a rate shock pushes new groups into payment problems. In high-stress areas the people in debt are largely the same people every year.
 4. **Stress scenario: a repeat of 2022–23** (rate +4 pp for two years) adds about **44,000 people** in debt nationally (+12.9%). **58%** of them (25,600) would be in the "Low stress" metropolitan cluster.
 
 | | |
