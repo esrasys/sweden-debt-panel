@@ -24,7 +24,8 @@ A panel of all **290 municipalities × 16 years** of Kronofogden (Swedish Enforc
    | **Medium stress** | 140 | Umeå, Kiruna; much of Norrland, Småland and Dalarna | 41 | 302 kSEK |
    | **High stress** | 82 | Filipstad, Ljusnarsberg, Södertälje, Botkyrka; parts of Värmland and Skåne | 58 | 297 kSEK |
 
-3. **The surprise: the *lowest*-stress areas are the *most* rate-sensitive.** Metropolitan municipalities react about 1.7–1.9 times as sensitive to rates (+4.0% per pp) as high-stress municipalities (+2.1% per pp). The difference is significant: 0.018, DK SE 0.004, p < 0.001. Debts are larger there and more tied to housing, so a rate shock pushes new groups into payment problems. In high-stress areas the people in debt are largely the same people every year.
+3. **The surprise: the *lowest*-stress areas are the *most* rate-sensitive.** Low-stress municipalities are about 1.7–1.9 times as sensitive to rates as high-stress municipalities, depending on the model (main model: +4.0% vs +2.1% per pp; difference 0.018, DK SE 0.004, p < 0.001). One possible explanation is that debts are larger there and more tied to housing, but this data can't test that.
+
 4. **Stress scenario: a repeat of 2022–23** (rate +4 pp for two years) adds about **44,000 people** in debt nationally (+12.9%). **58%** of them (25,600) would be in the "Low stress" metropolitan cluster.
 
 | | |
@@ -68,6 +69,7 @@ The two-year average was chosen over the current-year rate because it fits bette
 ## Limitations, stated as a validator would
 
 - **Macro drivers are national only.** Unemployment and the rate vary only over time (14 usable years), so identification rests on the time dimension. The next step is municipal unemployment from Arbetsförmedlingen.
+- - **One rate shock.** The difference between clusters holds with separate trends per cluster (+3.5% vs +2.0%) and in first differences (+3.6% vs +1.9%). With data up to 2021 only, it disappears (p = 0.71) and the rate effect turns negative. The result therefore rests on 2022–2025, when inflation was also high: it is an association, not proof of cause.
 - **Population denominator.** Debtors per 1,000 adults uses each municipality's 2025 adult population for every year, which is used only for clustering. The model uses log counts with fixed effects, so population levels drop out, but population *growth* partly ends up in the trend.
 - **The trend is assumed constant** in the scenario. The 2016 debt-restructuring reform and other policy changes are not modelled separately.
 - **Low power.** With T = 16, individual ADF tests have little power. The panel versions help but don't remove the problem.
